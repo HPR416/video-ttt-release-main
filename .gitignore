@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Detectron2 / ML outputs
+output/
+*.pth
+*.pkl
+
+# Logs
+carbon_logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+# initial git setup
